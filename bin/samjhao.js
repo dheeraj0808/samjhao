@@ -1,4 +1,9 @@
 #!/usr/bin/env node
+/*!
+ * samjhao: Node.js errors explained in Hinglish.
+ * Author: Dheeraj Singh (https://github.com/dheeraj0808)
+ * https://github.com/dheeraj0808/samjhao · MIT License
+ */
 'use strict';
 
 const { spawn } = require('child_process');
@@ -37,6 +42,8 @@ const HELP = `
     SAMJHAO_STACK=1          explanation ke saath poora stack bhi
     SAMJHAO_CONSOLE=0        console.error/log waale errors mat samjhao
     NO_COLOR=1               bina colour
+
+  Made by Dheeraj Singh · https://github.com/dheeraj0808
 `;
 
 function demo() {
@@ -92,7 +99,8 @@ function showList() {
   const items = list();
   out(`\n  samjhao ${items.length} tarah ke errors samjhata hai:\n`);
   for (const { id, title } of items) out(`  • ${title}  (${id})`);
-  out('\n  Koi error chhoot gaya? Issue ya PR bhejo: https://github.com/dheeraj0808/Samjhao-Package\n');
+  out('\n  Koi error chhoot gaya? Issue ya PR bhejo: https://github.com/dheeraj0808/samjhao');
+  out('  Made by Dheeraj Singh · https://github.com/dheeraj0808\n');
 }
 
 function run(command, commandArgs) {

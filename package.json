@@ -49,14 +49,17 @@
     "cli",
     "learn"
   ],
-  "author": "Dheeraj Singh (https://github.com/dheeraj0808)",
+  "author": {
+    "name": "Dheeraj Singh",
+    "url": "https://github.com/dheeraj0808"
+  },
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/dheeraj0808/Samjhao-Package.git"
+    "url": "git+https://github.com/dheeraj0808/samjhao.git"
   },
   "bugs": {
-    "url": "https://github.com/dheeraj0808/Samjhao-Package/issues"
+    "url": "https://github.com/dheeraj0808/samjhao/issues"
   },
-  "homepage": "https://github.com/dheeraj0808/Samjhao-Package#readme"
+  "homepage": "https://github.com/dheeraj0808/samjhao#readme"
 }

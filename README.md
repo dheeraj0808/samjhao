@@ -2,6 +2,8 @@
 
 Node.js errors explained in Hinglish, with the line that broke and how to fix it.
 
+By [Dheeraj Singh](https://github.com/dheeraj0808).
+
 ```bash
 npx samjhao node app.js
 ```
@@ -126,4 +128,4 @@ Node.js 18 or newer.
 
 ## License
 
-MIT. Made by [Xolro](https://xolro.com/developers).
+MIT. Made by [Dheeraj Singh](https://github.com/dheeraj0808).
