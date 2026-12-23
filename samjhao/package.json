@@ -1,0 +1,62 @@
+{
+  "name": "samjhao",
+  "version": "1.0.0",
+  "description": "Node.js errors explained in Hinglish, with the line and the fix. npx samjhao node app.js. Zero dependencies.",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "bin": {
+    "samjhao": "bin/samjhao.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./core": {
+      "types": "./core.d.ts",
+      "default": "./core.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "core.js",
+    "core.d.ts",
+    "lib/",
+    "bin/"
+  ],
+  "scripts": {
+    "test": "node --test test/rules.test.js test/cli.test.js",
+    "prepublishOnly": "npm test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "error",
+    "errors",
+    "hinglish",
+    "hindi",
+    "india",
+    "beginner",
+    "debug",
+    "explain",
+    "stack-trace",
+    "nodejs",
+    "express",
+    "mongoose",
+    "cli",
+    "learn"
+  ],
+  "author": "Dheeraj Singh (https://github.com/dheeraj0808)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dheeraj0808/Samjhao-Package.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dheeraj0808/Samjhao-Package/issues"
+  },
+  "homepage": "https://github.com/dheeraj0808/Samjhao-Package#readme"
+}
