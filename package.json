@@ -1,6 +1,6 @@
 {
   "name": "samjhao",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Node.js errors explained in Hinglish, with the line and the fix. npx samjhao node app.js. Zero dependencies.",
   "main": "./index.js",
   "types": "./index.d.ts",
